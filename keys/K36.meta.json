@@ -1,0 +1,21 @@
+{
+  "key_id": "K36",
+  "generation": 1,
+  "salt": "2db81817ee12ebeb774b50c408f7146b",
+  "owner_name": "wxxl",
+  "owner_uid": "8ccc4b7f-cd5b-4412-a401-dafb5fb673d6",
+  "base_fp": "b10ebd60dc99",
+  "server_repo": "lixinyu-husn/cloud-open-18",
+  "envelope": "keys/K36-gen1.enc",
+  "cron": "35 */2 * * *",
+  "concurrency_group": "eternal-K36",
+  "triad_group": "T12",
+  "triad_role": "C",
+  "peers": [
+    "K34",
+    "K35",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
